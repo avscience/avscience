@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
+  <title id="title">Andrej Visnjic — AVScience Aerospace Engineering Portfolio</title>
+  <desc id="desc">Technical aerospace header showing Andrej Visnjic, Virginia Tech Engineering, alongside a minimal U.S. Standard Atmosphere 1976 temperature profile curve from 0 to 86 km.</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D141F"/>
+      <stop offset="100%" stop-color="#131E2E"/>
+    </linearGradient>
+    <linearGradient id="curve-fill-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base frame -->
+  <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="8" fill="url(#bg-dark)" stroke="#243447" stroke-width="1.5"/>
+
+  <!-- Subtle left accent bar -->
+  <rect x="1" y="24" width="3" height="142" rx="1.5" fill="#38BDF8"/>
+
+  <!-- Subtle registration corner ticks -->
+  <g stroke="#2C4159" stroke-width="1">
+    <line x1="20" y1="18" x2="28" y2="18"/>
+    <line x1="20" y1="18" x2="20" y2="26"/>
+    <line x1="880" y1="172" x2="872" y2="172"/>
+    <line x1="880" y1="172" x2="880" y2="164"/>
+  </g>
+
+  <!-- Left typography block -->
+  <text x="38" y="48" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2">AVSCIENCE  //  ENGINEERING PORTFOLIO</text>
+
+  <text x="38" y="92" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">Andrej Visnjic</text>
+
+  <text x="38" y="120" fill="#B8C7D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">First-Year Engineering · Virginia Tech · Intended Aerospace Engineering</text>
+
+  <!-- Clean hairline divider -->
+  <line x1="38" y1="138" x2="540" y2="138" stroke="#223246" stroke-width="1"/>
+
+  <!-- Discipline line -->
+  <text x="38" y="160" fill="#8FA3BA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4">Scientific Computing   |   Systems Margin Analysis   |   Test Verification</text>
+
+  <!-- Right panel: Minimal USSA-1976 Temperature-Altitude Profile (0-86 km) -->
+  <g transform="translate(595, 22)">
+    <!-- Subtle plot frame -->
+    <rect x="0" y="0" width="275" height="146" rx="4" fill="#0B111A" stroke="#1E2D40" stroke-width="1"/>
+
+    <!-- Plot title -->
+    <text x="12" y="18" fill="#6E859E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">USSA-1976  T(h)  0–86 km</text>
+
+    <!-- Horizontal layer reference lines (86, 71, 51, 47, 32, 20, 11, 0 km) -->
+    <!-- y maps h in [0,86] km to [128, 30] -> y = 128 - (h/86)*98 -->
+    <!-- x maps T in [180,300] K to [42, 258] -> x = 42 + ((T-180)/120)*216 -->
+    <g stroke="#1B2A3C" stroke-width="0.8" stroke-dasharray="2,3">
+      <line x1="42" y1="115.5" x2="262" y2="115.5"/> <!-- 11 km tropopause -->
+      <line x1="42" y1="74.4" x2="262" y2="74.4"/>   <!-- 47 km stratopause -->
+      <line x1="42" y1="47.1" x2="262" y2="47.1"/>   <!-- 71 km mesosphere -->
+      <line x1="42" y1="30.0" x2="262" y2="30.0"/>   <!-- 86 km ceiling -->
+    </g>
+
+    <!-- Axes -->
+    <line x1="42" y1="28" x2="42" y2="128" stroke="#314761" stroke-width="1"/>
+    <line x1="42" y1="128" x2="262" y2="128" stroke="#314761" stroke-width="1"/>
+
+    <!-- Altitude labels -->
+    <g fill="#6E859E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" text-anchor="end">
+      <text x="37" y="131">0</text>
+      <text x="37" y="118">11</text>
+      <text x="37" y="77">47</text>
+      <text x="37" y="33">86</text>
+    </g>
+    <text x="10" y="84" fill="#526982" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" transform="rotate(-90 10 84)" text-anchor="middle">ALT (km)</text>
+
+    <!-- Temperature axis ticks -->
+    <g fill="#6E859E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" text-anchor="middle">
+      <text x="78" y="140">200 K</text>
+      <text x="150" y="140">240 K</text>
+      <text x="222" y="140">280 K</text>
+    </g>
+
+    <!-- Shaded area under curve to left axis -->
+    <!-- Points (h_km, T_K) -> (x, y):
+         (0, 288.15) -> (236.7, 128.0)
+         (11, 216.65) -> (108.0, 115.5)
+         (20, 216.65) -> (108.0, 105.2)
+         (32, 228.65) -> (129.6, 91.5)
+         (47, 270.65) -> (205.2, 74.4)
+         (51, 270.65) -> (205.2, 69.9)
+         (71, 214.65) -> (104.4, 47.1)
+         (86, 186.87) -> (54.4, 30.0) -->
+    <polygon points="42,128 236.7,128 108.0,115.5 108.0,105.2 129.6,91.5 205.2,74.4 205.2,69.9 104.4,47.1 54.4,30.0 42,30.0" fill="url(#curve-fill-dark)"/>
+
+    <!-- USSA-1976 Temperature Profile polyline -->
+    <polyline points="236.7,128.0 108.0,115.5 108.0,105.2 129.6,91.5 205.2,74.4 205.2,69.9 104.4,47.1 54.4,30.0" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- Highlight dot at 10 km cruise (223.25 K -> x=119.85, y=116.6) -->
+    <line x1="42" y1="116.6" x2="119.9" y2="116.6" stroke="#D97736" stroke-width="0.9" stroke-dasharray="2,2"/>
+    <circle cx="119.9" cy="116.6" r="3.4" fill="#D97736" stroke="#0B111A" stroke-width="1.2"/>
+    <text x="148" y="114" fill="#D99B66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">10 km · 223.3 K</text>
+  </g>
+</svg>
