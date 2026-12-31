@@ -4,51 +4,27 @@
   <img alt="Andrej Visnjic — AVScience Aerospace Engineering Portfolio" src="assets/header-light.svg" width="100%">
 </picture>
 
-I am **Andrej Visnjic**, a first-year engineering student at **Virginia Tech** intending to specialize in **Aerospace Engineering**.
 
-Under **AVScience**, I build small, verifiable engineering software focused on atmospheric and flight modeling, aerospace systems margin analysis, and test-data verification. My goal is to pair fundamental aerospace equations and published standards with clean architecture, reproducible benchmarks, and automated testing.
+I'm **Andrej Visnjic**, an engineering student at **Virginia Tech** pursuing aerospace engineering. I build tools for modeling flight conditions, reviewing spacecraft designs, and comparing lab measurements.
 
----
+## Engineering projects
 
-### Selected Engineering Work
+### [Aerospace Toolkit](https://github.com/avscience/aerospace-toolkit) · Python
 
-#### Flagship Software
+How do pressure, density, temperature, and the speed of sound change as you climb? Move one slider to explore all four profiles from sea level to 86 km. The [atmosphere guide](https://github.com/avscience/aerospace-toolkit/blob/main/docs/standard-atmosphere.md) covers the equations, altitude conventions, and reference data.
 
-| Repository | Technical Scope | Stack & Verification |
-| --- | --- | --- |
-| [**aerospace-toolkit**](https://github.com/avscience/aerospace-toolkit) | Vectorized U.S. Standard Atmosphere, 1976 solver (0–86 km geometric, Table 8 molecular-weight correction), CLI, and interactive 4-panel Matplotlib altitude profiles. Planned foundation for aerodynamics and orbital modules. | Python 3.13, NumPy, Matplotlib, Pytest · Validated against NASA/TM-2005-213659 & PDAS Table 1 · GitHub Actions CI (Ubuntu & Windows) |
-| [**MarginLedger**](https://github.com/avscience/MarginLedger) | Git-native civil aerospace mass properties, 3D CoM and 3×3 parallel-axis inertia tensor, multi-mode power & mission battery DoD, revision diff attribution, and AIAA S-120A-inspired CI margin gates with an offline local Studio UI. | Zero-dependency Node.js (>=18), SVG charts, HTML/Markdown reports · Automated unit/CLI/server tests · GitHub Actions CI (Node 20 & 22) |
+[ShadowPass proposal](https://github.com/avscience/aerospace-toolkit/pull/1) explores a different question. How many eclipses can a satellite survive before its battery runs short?
 
-#### Prototypes & Test-Analysis Showcases
+### [MarginLedger](https://github.com/avscience/MarginLedger) · Node.js
 
-| Repository | Technical Scope | Artifacts Included |
-| --- | --- | --- |
-| [**ThermoTrace-demo**](https://github.com/avscience/ThermoTrace-demo) | Offline thermal chamber test-run comparison preview highlighting timestamp alignment via linear interpolation, threshold divergence flagging, and logger sampling-gap detection. *(Application source is private; preview uses synthetic data.)* | Synthetic chamber CSV logs, aligned comparison output, UI screenshot, sample PDF report |
+Which design change consumed the mass margin? Follow a simulated satellite through three revisions and trace the change to individual components. The [walkthrough](https://github.com/avscience/MarginLedger#quickstart-demo) generates offline reports for mass, center of mass, inertia, and power.
 
-> **Earlier Outreach:** [**AV-science**](https://github.com/avscience/AV-science) is an earlier static HTML/CSS science-project hub created prior to focusing this portfolio on aerospace engineering software, alongside educational videos at [youtube.com/@AVScience](https://www.youtube.com/@AVScience).
+### [ThermoTrace](https://github.com/avscience/ThermoTrace-demo) · Public demo
 
----
+Did a thermal test drift, or did the logger miss samples? Compare two synthetic chamber runs with a gap in the second recording. Explore the [aligned data](https://github.com/avscience/ThermoTrace-demo/blob/main/comparison.csv) or read the [sample report](https://github.com/avscience/ThermoTrace-demo/blob/main/sample-report.pdf). The application source is private.
 
-### Engineering Interests & Practice
+## How I work
 
-- **Primary Interests:** Atmospheric and flight modeling, vehicle systems engineering (mass, inertia, and power budgets), instrumentation and thermal/environmental test verification, and numerical methods for aerodynamics and propulsion.
-- **Verification Discipline:** Physics and systems modules are checked against primary references (NOAA/NASA/USAF U.S. Standard Atmosphere 1976, NASA Technical Memoranda, ANSI/AIAA S-120A concepts), physical invariants, and automated cross-platform CI rather than relying on unverified scripts.
-- **Transparency & Attribution:** Modern AI coding assistants are part of my development workflow for scaffolding, refactoring, and documentation polish. For every repository, I take direct responsibility for the engineering scope, governing equations, reference benchmark selection, verification tests, and documented model limits. All tools here are for educational and preliminary analysis—not flight qualification.
+I use Python, NumPy, SciPy, Matplotlib, and JavaScript. I check models against reference data and physical constraints, and use automated tests to catch regressions. AI assistants help with scaffolding, refactoring, and documentation. I take responsibility for the equations, benchmarks, and limitations. These tools support learning and preliminary analysis only.
 
----
-
-### Technical Stack
-
-| Domain | Tools Used Across Public Repositories |
-| --- | --- |
-| **Scientific Computing** | Python 3.13, NumPy, SciPy, Matplotlib, Pytest, `uv` |
-| **Systems & Web Tooling** | JavaScript (ES Modules / Node.js), HTML/CSS, SVG data visualization |
-| **Engineering Workflow** | Git, GitHub Actions CI, reproducible synthetic test fixtures, Markdown/LaTeX technical documentation |
-
----
-
-### Background
-
-- **Education:** B.S. Engineering (First-Year, Intended Aerospace Engineering), Virginia Tech — Blacksburg, VA
-- **Outreach:** [YouTube (@AVScience)](https://www.youtube.com/@AVScience)
-- **Portfolio Standard:** Each flagship project documents its problem definition, governing references, architecture, verification residuals, and physical limitations.
+[Earlier science projects](https://github.com/avscience/AV-science) · [AVScience on YouTube](https://www.youtube.com/@AVScience)
